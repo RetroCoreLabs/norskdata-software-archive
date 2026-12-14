@@ -1,6 +1,10 @@
 id: img-4cd534c63010
 volumeName: null
 md5: 4cd534c6301071f5c413387756d40eba
+product:
+  id: ND-10166
+  version: E
+  diskNumber: 9
 image:
   sizeBytes: 314368
   format: raw

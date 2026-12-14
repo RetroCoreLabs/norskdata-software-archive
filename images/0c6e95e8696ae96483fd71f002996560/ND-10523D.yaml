@@ -470,7 +470,8 @@ provenance:
 imagingLogs:
   - ND-10523D.log
 photos:
-  disk: []
+  disk:
+    - ND-10523D-PHOTO.png
   set: []
 tags: []
 docs:

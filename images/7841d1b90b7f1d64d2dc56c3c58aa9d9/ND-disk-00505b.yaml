@@ -1,6 +1,10 @@
 id: img-7841d1b90b7f
 volumeName: ND-10523C-PART1
 md5: 7841d1b90b7f1d64d2dc56c3c58aa9d9
+product:
+  id: ND-10523
+  version: C
+  diskNumber: 1
 image:
   sizeBytes: 315392
   format: raw

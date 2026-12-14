@@ -1,6 +1,10 @@
 id: os-n-102-2921-i-64ff9c6b
 volumeName: N-102-2921-I
 md5: 64ff9c6bcba4eb46204a7b8c8f44c33a
+product:
+  id: ND-10174
+  version: J 85-10-09
+  diskNumber: 1
 image:
   sizeBytes: 1261568
   format: raw
@@ -167,10 +171,9 @@ provenance:
 imagingLogs:
   - N-102-292-I.log
 photos:
-  disk: []
-  set:
-    - ND-PATCH-SIN-J-PHOTO.png
+  disk:
     - SINTRAN-J-PHOTO.png
+  set: []
 tags: []
 docs:
   piDocId: null

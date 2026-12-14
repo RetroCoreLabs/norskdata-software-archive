@@ -1,6 +1,9 @@
 id: img-4e2e1013a6e1
 volumeName: ND-10013K-PATCH
 md5: 4e2e1013a6e163fd05ae92bfb54ee431
+product:
+  id: ND-10013
+  version: K
 image:
   sizeBytes: 315392
   format: raw

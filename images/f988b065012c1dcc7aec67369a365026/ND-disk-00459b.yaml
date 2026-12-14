@@ -1,6 +1,10 @@
 id: img-f988b065012c
 volumeName: null
 md5: f988b065012c1dcc7aec67369a365026
+product:
+  id: ND-10190
+  version: D
+  diskNumber: 2
 image:
   sizeBytes: 315392
   format: raw

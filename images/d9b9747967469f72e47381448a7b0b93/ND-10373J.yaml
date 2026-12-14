@@ -265,7 +265,8 @@ provenance:
 imagingLogs:
   - ND-10373J.log
 photos:
-  disk: []
+  disk:
+    - ND-10373J-PHOTO.png
   set: []
 tags: []
 docs:

@@ -137,7 +137,8 @@ imagingLogs:
   - PRMAN-SOURCE.log
   - 210943A01-NO-01D.log
 photos:
-  disk: []
+  disk:
+    - 210943A01-NO-01D-PHOTO.png
   set: []
 tags: []
 docs:

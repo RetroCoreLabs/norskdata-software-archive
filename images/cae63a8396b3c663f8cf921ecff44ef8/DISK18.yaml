@@ -1,6 +1,10 @@
 id: img-cae63a8396b3
 volumeName: null
 md5: cae63a8396b3c663f8cf921ecff44ef8
+product:
+  id: ND-10174
+  version: H
+  diskNumber: 1
 image:
   sizeBytes: 294912
   format: raw

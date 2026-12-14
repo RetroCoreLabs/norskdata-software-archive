@@ -1,6 +1,9 @@
 id: patch-nd-patch-sin-j-b69246c3
 volumeName: ND-PATCH-SIN-J
 md5: b69246c3abc2464124521ed9f334d5ee
+product:
+  id: ND-211291
+  version: J-006100
 image:
   sizeBytes: 1261568
   format: raw
@@ -94,10 +97,9 @@ provenance:
 imagingLogs:
   - ND-PATCH-SIN-J.log
 photos:
-  disk: []
-  set:
+  disk:
     - ND-PATCH-SIN-J-PHOTO.png
-    - SINTRAN-J-PHOTO.png
+  set: []
 tags: []
 docs:
   piDocId: null

@@ -1,6 +1,10 @@
 id: img-2e8b3e9cb2ca
 volumeName: ND-10079K-SWE-1
 md5: 2e8b3e9cb2ca8e064a7f9e73013c2399
+product:
+  id: ND-10079
+  version: K
+  diskNumber: 1
 image:
   sizeBytes: 315392
   format: raw

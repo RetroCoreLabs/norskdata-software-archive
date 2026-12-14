@@ -39,7 +39,8 @@ provenance:
 imagingLogs:
   - ND-10374C-PART3.log
 photos:
-  disk: []
+  disk:
+    - ND-10374C-PART3-PHOTO.png
   set: []
 tags: []
 docs:

@@ -1,6 +1,9 @@
 id: patch-patch-sintran-8e400368
 volumeName: PATCH-SINTRAN
 md5: 8e40036824a35517366af12b15cbbf8b
+product:
+  id: ND-211291
+  version: H
 image:
   sizeBytes: 315392
   format: raw

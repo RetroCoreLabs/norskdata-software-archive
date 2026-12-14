@@ -1,6 +1,9 @@
 id: patch-patch-sintran-2f0b7205
 volumeName: PATCH-SINTRAN
 md5: 2f0b7205975e952e9481476f15f5a7b9
+product:
+  id: ND-211291
+  version: H
 image:
   sizeBytes: 315392
   format: raw

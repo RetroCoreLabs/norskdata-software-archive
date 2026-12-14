@@ -1,6 +1,9 @@
 id: img-3ef6bcd5716f
 volumeName: null
 md5: 3ef6bcd5716f87df6950938f9046b5e5
+product:
+  id: ND-10523
+  version: D
 image:
   sizeBytes: 1260544
   format: raw

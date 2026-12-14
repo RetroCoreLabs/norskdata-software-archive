@@ -1,6 +1,10 @@
 id: os-n-100-1002-i-4d3a4ac8
 volumeName: N-100-1002-II
 md5: 4d3a4ac8533947cd74a3479dd3ea7aaa
+product:
+  id: ND-10174
+  version: J
+  diskNumber: 2
 image:
   sizeBytes: 315392
   format: raw

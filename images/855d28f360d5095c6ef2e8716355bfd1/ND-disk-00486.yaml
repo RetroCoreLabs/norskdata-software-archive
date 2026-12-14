@@ -1,6 +1,9 @@
 id: patch-nd-patch-sin-j-855d28f3
 volumeName: ND-PATCH-SIN-J
 md5: 855d28f360d5095c6ef2e8716355bfd1
+product:
+  id: ND-211291
+  version: J-010300
 image:
   sizeBytes: 315392
   format: raw

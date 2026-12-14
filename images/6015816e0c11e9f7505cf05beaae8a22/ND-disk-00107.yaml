@@ -1,6 +1,9 @@
 id: patch-nd-patch-sin-j41-6015816e
 volumeName: ND-PATCH-SIN-J41
 md5: 6015816e0c11e9f7505cf05beaae8a22
+product:
+  id: ND-211291
+  version: J41
 image:
   sizeBytes: 1310720
   format: raw

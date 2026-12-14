@@ -111,7 +111,8 @@ provenance:
 imagingLogs:
   - ND-10374C-PART2.log
 photos:
-  disk: []
+  disk:
+    - ND-10374C-PART2-PHOTO.png
   set: []
 tags: []
 docs:

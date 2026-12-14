@@ -1,6 +1,10 @@
 id: img-9504ae98b3ca
 volumeName: null
 md5: 9504ae98b3cad427d794fd0d894ebb06
+product:
+  id: ND-10522
+  version: B
+  diskNumber: 2
 image:
   sizeBytes: 313856
   format: raw
