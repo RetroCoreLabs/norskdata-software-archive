@@ -307,7 +307,10 @@ export async function scanFolderArtifacts(
   const otherDiskLogs: string[] = [];
 
   const imgBases = imgFilenames.map(f => f.replace(/\.[^.]+$/i, '').toLowerCase());
-  const volBases = volumeNames.filter(Boolean).map(v => v!.toLowerCase());
+  // One entry per image, in the same order as imgBases: an image without a
+  // volume name keeps its (empty) place. Dropping it moved every later name one
+  // step up, and a photo or log matched by volume name went to the wrong disk.
+  const volBases = volumeNames.map(v => v?.toLowerCase() ?? '');
 
   const photoExts = new Set(ext_cfg.photo.map(e => e.toLowerCase()));
   const docExts = new Set(ext_cfg.document.map(e => e.toLowerCase()));

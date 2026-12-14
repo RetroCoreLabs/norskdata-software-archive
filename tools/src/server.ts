@@ -2827,11 +2827,11 @@ app.post('/api/import/attach-artifacts', async (req, res) => {
     }
 
     // Scan the source folder for artifacts
-    const imgFiles = entries.map(e => {
-      const p = e.storage?.git?.imagePath;
-      return p ? basename(p).replace(/\.gz$/, '') : '';
-    }).filter(Boolean);
-    const volNames = entries.map(e => e.volumeName);
+    // Both lists come from the same entries: the scan pairs them by position,
+    // so an entry without an image must be left out of both or neither.
+    const withImage = entries.filter(e => e.storage?.git?.imagePath);
+    const imgFiles = withImage.map(e => basename(e.storage!.git!.imagePath).replace(/\.gz$/, ''));
+    const volNames = withImage.map(e => e.volumeName);
     const artifacts = await scanFolderArtifacts(sourcePath, imgFiles, volNames);
 
     let attached = 0;
