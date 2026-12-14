@@ -274,6 +274,19 @@ export const DEFAULT_SCAN_EXTENSIONS: ScanExtensions = {
 };
 
 /**
+ * The disk names a photo file can stand for, lower case: its name without the
+ * extension, and the same without a "-PHOTO" ending. Collections name a label
+ * photo either way - ND-10022T.JPG or PRMAN-SOURCE-PHOTO.png. Comparing only
+ * the full name made every "-PHOTO" file a photo of the whole set, so it was
+ * copied to all disks of the folder and shown on disks it does not belong to.
+ */
+export function photoDiskNames(filename: string): string[] {
+  const base = filename.replace(/\.[^.]+$/i, '').toLowerCase();
+  const withoutEnding = base.replace(/[-_ ]photo$/, '');
+  return withoutEnding && withoutEnding !== base ? [base, withoutEnding] : [base];
+}
+
+/**
  * Scan a source folder for all files, classify them by extension config.
  * Returns classified artifacts + unmapped files.
  */
@@ -328,10 +341,10 @@ export async function scanFolderArtifacts(
 
       if (photoExts.has(ext)) {
         // Photo: check if it matches a specific disk
-        const photoBase = f.replace(/\.[^.]+$/i, '').toLowerCase();
+        const photoNames = photoDiskNames(f);
         let matched = false;
         for (let i = 0; i < imgBases.length; i++) {
-          if (photoBase === imgBases[i] || (volBases[i] && photoBase === volBases[i])) {
+          if (photoNames.includes(imgBases[i]) || (volBases[i] && photoNames.includes(volBases[i]))) {
             const key = imgFilenames[i];
             if (!diskPhotos.has(key)) diskPhotos.set(key, []);
             diskPhotos.get(key)!.push(f);
@@ -342,7 +355,7 @@ export async function scanFolderArtifacts(
         if (!matched) {
           // Named after a disk that is in the folder but not in this run -
           // that disk's photo, never the set's.
-          if (folderImgBases.has(photoBase)) otherDiskPhotos.push(f);
+          if (photoNames.some(n => folderImgBases.has(n))) otherDiskPhotos.push(f);
           else setPhotos.push(f);
         }
       } else if (f.toLowerCase() === 'labels.txt') {
