@@ -1,0 +1,72 @@
+id: img-0f9be52d61f1
+volumeName: KOM
+md5: 0f9be52d61f157cc32bf2c96fa55a39e
+product:
+  id: KERMIT
+image:
+  sizeBytes: 1261568
+  format: raw
+  controller: floppy
+  totalPages: 616
+  pageSize: 2048
+  bootFormat: none
+filesystem: ndfs
+ndfs:
+  users:
+    - name: FLOPPY-USER
+      pagesUsed: 32
+  files:
+    - name: KERMIT:PROG
+      type: PROG
+      pages: 23
+      bytes: 45568
+      userName: FLOPPY-USER
+      dateCreated: 2645489682
+      lastDateRead: 2798567502
+      lastDateWritten: 2645489683
+      dateCreatedStr: 1989-06-23 15:32:18
+      lastDateReadStr: 1991-11-07 12:01:14
+      lastDateWrittenStr: 1989-06-23 15:32:19
+      bpunValid: null
+    - name: KERMIT:HLIB
+      type: HLIB
+      pages: 1
+      bytes: 420
+      userName: FLOPPY-USER
+      dateCreated: 2645489697
+      lastDateRead: 2798567509
+      lastDateWritten: 2645489698
+      dateCreatedStr: 1989-06-23 15:32:33
+      lastDateReadStr: 1991-11-07 12:01:21
+      lastDateWrittenStr: 1989-06-23 15:32:34
+      bpunValid: null
+    - name: KERMIT:HELP
+      type: HELP
+      pages: 4
+      bytes: 6915
+      userName: FLOPPY-USER
+      dateCreated: 2645489701
+      lastDateRead: 2798567513
+      lastDateWritten: 2645489702
+      dateCreatedStr: 1989-06-23 15:32:37
+      lastDateReadStr: 1991-11-07 12:01:25
+      lastDateWrittenStr: 1989-06-23 15:32:38
+      bpunValid: null
+provenance:
+  contributor: Tingo
+  originalPath: tingo/kermit_kom.img
+  dateImaged: 2013-02-14
+  importedAt: 2026-12-14T00:01:54.307Z
+photos:
+  disk: []
+  set: []
+tags: []
+docs:
+  piDocId: null
+  pdDocId: null
+  relatedDocIds: []
+  externalUrls: []
+storageClass: floppy-in-git
+internetArchive:
+  itemId: norskdata-floppy-img-0f9be52d61f1
+  syncStatus: pending
