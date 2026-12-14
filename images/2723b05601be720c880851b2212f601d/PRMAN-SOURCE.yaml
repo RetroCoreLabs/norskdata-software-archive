@@ -1,6 +1,9 @@
 id: img-2723b05601be
 volumeName: PRMAN-SOURCE
 md5: 2723b05601be720c880851b2212f601d
+product:
+  id: ND-210943
+  version: C00
 image:
   sizeBytes: 1261568
   format: raw
@@ -36,11 +39,9 @@ imagingLogs:
   - 210943A01-NO-02D.log
   - PRMAN-SOURCE.log
 photos:
-  disk: []
-  set:
-    - 210943A01-NO-01D-PHOTO.png
-    - 210943A01-NO-02D-PHOTO.png
+  disk:
     - PRMAN-SOURCE-PHOTO.png
+  set: []
 tags: []
 docs:
   piDocId: null

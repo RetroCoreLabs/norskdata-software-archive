@@ -1,6 +1,9 @@
 id: patch-nd-patch-sin-j41-d477f07c
 volumeName: ND-PATCH-SIN-J41
 md5: d477f07cc3562a22b745ad62d18b52b9
+product:
+  id: ND-211291
+  version: J41
 image:
   sizeBytes: 1310720
   format: raw

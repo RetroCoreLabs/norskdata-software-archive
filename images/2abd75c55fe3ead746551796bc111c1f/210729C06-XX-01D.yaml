@@ -1,0 +1,183 @@
+id: nd-210729-c06-d1-2abd75c5
+volumeName: 210729C06-XX-01D
+md5: 2abd75c55fe3ead746551796bc111c1f
+product:
+  id: ND-210729
+  version: C06
+  diskNumber: 1
+  language: XX
+image:
+  sizeBytes: 1261568
+  format: raw
+  controller: floppy
+  totalPages: 616
+  pageSize: 2048
+  bootFormat: none
+filesystem: ndfs
+ndfs:
+  users:
+    - name: FLOPPY-USER
+      pagesUsed: 390
+  files:
+    - name: INSTALL-UNIQ:PROG
+      type: PROG
+      pages: 46
+      bytes: 156710
+      userName: FLOPPY-USER
+      dateCreated: 2505481812
+      lastDateRead: 2836178890
+      lastDateWritten: 2529475373
+      dateCreatedStr: 1987-05-11 09:57:20
+      lastDateReadStr: 1992-04-06 10:31:10
+      lastDateWrittenStr: 1987-11-02 11:44:45
+      bpunValid: null
+    - name: UNIQ-IN-S1-C06:PROG
+      type: PROG
+      pages: 63
+      bytes: 191600
+      userName: FLOPPY-USER
+      dateCreated: 2508541573
+      lastDateRead: 2836178909
+      lastDateWritten: 2561714304
+      dateCreatedStr: 1987-06-02 20:58:05
+      lastDateReadStr: 1992-04-06 10:31:29
+      lastDateWrittenStr: 1988-02-24 10:34:00
+      bpunValid: null
+    - name: UNIQ-CONV-C06:PROG
+      type: PROG
+      pages: 105
+      bytes: 231424
+      userName: FLOPPY-USER
+      dateCreated: 2528547099
+      lastDateRead: 2836179057
+      lastDateWritten: 2555299720
+      dateCreatedStr: 1987-10-27 09:04:27
+      lastDateReadStr: 1992-04-06 10:33:49
+      lastDateWrittenStr: 1988-01-07 12:30:08
+      bpunValid: null
+    - name: UNIQ-S-RT-C06:BRF
+      type: BRF
+      pages: 38
+      bytes: 75912
+      userName: FLOPPY-USER
+      dateCreated: 2558196856
+      lastDateRead: 2836178995
+      lastDateWritten: 2560145303
+      dateCreatedStr: 1988-01-29 15:49:56
+      lastDateReadStr: 1992-04-06 10:32:51
+      lastDateWrittenStr: 1988-02-12 11:30:23
+      bpunValid: null
+    - name: UNIQ-S-MAIN-C06:BRF
+      type: BRF
+      pages: 31
+      bytes: 63281
+      userName: FLOPPY-USER
+      dateCreated: 2558196855
+      lastDateRead: 2836178984
+      lastDateWritten: 2560145303
+      dateCreatedStr: 1988-01-29 15:49:55
+      lastDateReadStr: 1992-04-06 10:32:40
+      lastDateWrittenStr: 1988-02-12 11:30:23
+      bpunValid: null
+    - name: UNIQ-S-COMP-C06:BRF
+      type: BRF
+      pages: 30
+      bytes: 60717
+      userName: FLOPPY-USER
+      dateCreated: 2558196856
+      lastDateRead: 2836179010
+      lastDateWritten: 2560145303
+      dateCreatedStr: 1988-01-29 15:49:56
+      lastDateReadStr: 1992-04-06 10:33:02
+      lastDateWrittenStr: 1988-02-12 11:30:23
+      bpunValid: null
+    - name: UNIQ-S-LIB-C06:BRF
+      type: BRF
+      pages: 56
+      bytes: 113559
+      userName: FLOPPY-USER
+      dateCreated: 2558196856
+      lastDateRead: 2836179027
+      lastDateWritten: 2560145304
+      dateCreatedStr: 1988-01-29 15:49:56
+      lastDateReadStr: 1992-04-06 10:33:19
+      lastDateWrittenStr: 1988-02-12 11:30:24
+      bpunValid: null
+    - name: UNIQ-S-SPEC-C06:BRF
+      type: BRF
+      pages: 4
+      bytes: 7833
+      userName: FLOPPY-USER
+      dateCreated: 2558196857
+      lastDateRead: 2836179021
+      lastDateWritten: 2560145304
+      dateCreatedStr: 1988-01-29 15:49:57
+      lastDateReadStr: 1992-04-06 10:33:13
+      lastDateWrittenStr: 1988-02-12 11:30:24
+      bpunValid: null
+    - name: UNIQ-S-DUMMY-C06:BRF
+      type: BRF
+      pages: 1
+      bytes: 1951
+      userName: FLOPPY-USER
+      dateCreated: 2558196857
+      lastDateRead: 2836179043
+      lastDateWritten: 2560145305
+      dateCreatedStr: 1988-01-29 15:49:57
+      lastDateReadStr: 1992-04-06 10:33:35
+      lastDateWrittenStr: 1988-02-12 11:30:25
+      bpunValid: null
+    - name: UNIQ-32-C06:BRF
+      type: BRF
+      pages: 1
+      bytes: 350
+      userName: FLOPPY-USER
+      dateCreated: 2507584031
+      lastDateRead: 2836179047
+      lastDateWritten: 2518108534
+      dateCreatedStr: 1987-05-27 11:08:31
+      lastDateReadStr: 1992-04-06 10:33:39
+      lastDateWrittenStr: 1987-08-11 20:37:54
+      bpunValid: null
+    - name: UNIQ-48-C06:BRF
+      type: BRF
+      pages: 1
+      bytes: 351
+      userName: FLOPPY-USER
+      dateCreated: 2507584031
+      lastDateRead: 2564082274
+      lastDateWritten: 2518108539
+      dateCreatedStr: 1987-05-27 11:08:31
+      lastDateReadStr: 1988-03-10 12:41:34
+      lastDateWrittenStr: 1987-08-11 20:37:59
+      bpunValid: null
+    - name: UNIQ-S-WP-N-C06:BRF
+      type: BRF
+      pages: 1
+      bytes: 358
+      userName: FLOPPY-USER
+      dateCreated: 2558196857
+      lastDateRead: 2836179052
+      lastDateWritten: 2560145305
+      dateCreatedStr: 1988-01-29 15:49:57
+      lastDateReadStr: 1992-04-06 10:33:44
+      lastDateWrittenStr: 1988-02-12 11:30:25
+      bpunValid: null
+provenance:
+  contributor: Tingo
+  originalPath: tingo/210729C06-XX-01D.img
+  dateImaged: 2016-07-23
+  importedAt: 2026-12-14T00:01:54.219Z
+photos:
+  disk: []
+  set: []
+tags: []
+docs:
+  piDocId: null
+  pdDocId: null
+  relatedDocIds: []
+  externalUrls: []
+storageClass: floppy-in-git
+internetArchive:
+  itemId: norskdata-floppy-nd-210729-c06-d1-2abd75c5
+  syncStatus: pending

@@ -1,6 +1,10 @@
 id: img-5b69130e5602
 volumeName: null
 md5: 5b69130e56024f3c21e4b252dd6e218c
+product:
+  id: ND-10174
+  version: H
+  diskNumber: 3
 image:
   sizeBytes: 315392
   format: raw

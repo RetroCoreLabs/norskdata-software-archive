@@ -1,6 +1,10 @@
 id: img-83063d8d135a
 volumeName: null
 md5: 83063d8d135a9c5c8dc70d0a0ee8e833
+product:
+  id: ND-211187
+  version: A00
+  diskNumber: 3
 image:
   sizeBytes: 1310720
   format: raw

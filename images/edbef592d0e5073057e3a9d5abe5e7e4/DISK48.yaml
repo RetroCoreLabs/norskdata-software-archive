@@ -1,6 +1,9 @@
 id: img-edbef592d0e5
 volumeName: null
 md5: edbef592d0e5073057e3a9d5abe5e7e4
+product:
+  id: ND-10112
+  version: B
 image:
   sizeBytes: 290816
   format: raw

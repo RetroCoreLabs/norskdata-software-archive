@@ -1,6 +1,9 @@
 id: patch-patch-sintran-e559fab2
 volumeName: PATCH-SINTRAN
 md5: e559fab2bcb8213653230dd418beb22e
+product:
+  id: ND-211291
+  version: H
 image:
   sizeBytes: 315392
   format: raw

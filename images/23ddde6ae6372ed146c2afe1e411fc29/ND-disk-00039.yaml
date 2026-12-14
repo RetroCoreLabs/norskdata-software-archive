@@ -1,6 +1,9 @@
 id: img-23ddde6ae637
 volumeName: null
 md5: 23ddde6ae6372ed146c2afe1e411fc29
+product:
+  id: ND-10005
+  version: U
 image:
   sizeBytes: 1310720
   format: raw

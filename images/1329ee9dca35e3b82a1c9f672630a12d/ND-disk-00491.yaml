@@ -1,6 +1,9 @@
 id: img-1329ee9dca35
 volumeName: null
 md5: 1329ee9dca35e3b82a1c9f672630a12d
+product:
+  id: ND-10634
+  version: A
 image:
   sizeBytes: 315392
   format: raw

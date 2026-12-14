@@ -1,0 +1,203 @@
+id: img-2a4a2a023798
+volumeName: MEDITEBS
+md5: 2a4a2a023798689bf4b2815550e73f8c
+image:
+  sizeBytes: 1261568
+  format: raw
+  controller: floppy
+  totalPages: 616
+  pageSize: 2048
+  bootFormat: none
+filesystem: ndfs
+ndfs:
+  users:
+    - name: SYSTEM
+      pagesUsed: 169
+  files:
+    - name: FLAG-WERKBON:FTN
+      type: FTN
+      pages: 2
+      bytes: 2783
+      userName: SYSTEM
+      dateCreated: 2697920739
+      lastDateRead: 2698686890
+      lastDateWritten: 2698032180
+      dateCreatedStr: 1990-03-07 16:03:35
+      lastDateReadStr: 1990-03-13 11:06:42
+      lastDateWrittenStr: 1990-03-08 11:16:52
+      bpunValid: null
+    - name: FLAG-WERKBON:INCL
+      type: INCL
+      pages: 3
+      bytes: 667
+      userName: SYSTEM
+      dateCreated: 2697921348
+      lastDateRead: 2698686893
+      lastDateWritten: 2698033313
+      dateCreatedStr: 1990-03-07 16:13:04
+      lastDateReadStr: 1990-03-13 11:06:45
+      lastDateWrittenStr: 1990-03-08 11:34:33
+      bpunValid: null
+    - name: FLAG-WERKBON:PROG
+      type: PROG
+      pages: 23
+      bytes: 47104
+      userName: SYSTEM
+      dateCreated: 2697920754
+      lastDateRead: 2698686896
+      lastDateWritten: 2698032197
+      dateCreatedStr: 1990-03-07 16:03:50
+      lastDateReadStr: 1990-03-13 11:06:48
+      lastDateWrittenStr: 1990-03-08 11:17:05
+      bpunValid: null
+    - name: FLAG-WERKBON:MODE
+      type: MODE
+      pages: 1
+      bytes: 164
+      userName: SYSTEM
+      dateCreated: 2697920758
+      lastDateRead: 2698686903
+      lastDateWritten: 2697926028
+      dateCreatedStr: 1990-03-07 16:03:54
+      lastDateReadStr: 1990-03-13 11:06:55
+      lastDateWrittenStr: 1990-03-07 17:22:12
+      bpunValid: null
+    - name: PROT-LOADER:FTN
+      type: FTN
+      pages: 4
+      bytes: 6822
+      userName: SYSTEM
+      dateCreated: 2697670766
+      lastDateRead: 2698686906
+      lastDateWritten: 2698044275
+      dateCreatedStr: 1990-03-05 19:01:46
+      lastDateReadStr: 1990-03-13 11:06:58
+      lastDateWrittenStr: 1990-03-08 14:13:51
+      bpunValid: null
+    - name: PROT-LOADER:INCL
+      type: INCL
+      pages: 3
+      bytes: 1239
+      userName: SYSTEM
+      dateCreated: 2697907351
+      lastDateRead: 2698686913
+      lastDateWritten: 2698042422
+      dateCreatedStr: 1990-03-07 12:50:23
+      lastDateReadStr: 1990-03-13 11:07:01
+      lastDateWrittenStr: 1990-03-08 13:48:54
+      bpunValid: null
+    - name: PROT-LOADER:PROG
+      type: PROG
+      pages: 53
+      bytes: 108544
+      userName: SYSTEM
+      dateCreated: 2697670969
+      lastDateRead: 2698686916
+      lastDateWritten: 2698046561
+      dateCreatedStr: 1990-03-05 19:04:57
+      lastDateReadStr: 1990-03-13 11:07:04
+      lastDateWrittenStr: 1990-03-08 14:49:33
+      bpunValid: null
+    - name: PROT-LOADER:MODE
+      type: MODE
+      pages: 1
+      bytes: 246
+      userName: SYSTEM
+      dateCreated: 2574727187
+      lastDateRead: 2698686932
+      lastDateWritten: 2698042481
+      dateCreatedStr: 1988-05-27 19:32:19
+      lastDateReadStr: 1990-03-13 11:07:20
+      lastDateWrittenStr: 1990-03-08 13:49:49
+      bpunValid: null
+    - name: PROT-SCR:BRF
+      type: BRF
+      pages: 1
+      bytes: 801
+      userName: SYSTEM
+      dateCreated: 2697895406
+      lastDateRead: 2698686935
+      lastDateWritten: 2698043985
+      dateCreatedStr: 1990-03-07 09:55:46
+      lastDateReadStr: 1990-03-13 11:07:23
+      lastDateWrittenStr: 1990-03-08 14:09:17
+      bpunValid: null
+    - name: FOCUS-CODE-G00:BRF
+      type: BRF
+      pages: 54
+      bytes: 108767
+      userName: SYSTEM
+      dateCreated: 2524771033
+      lastDateRead: 2698686937
+      lastDateWritten: 2524771034
+      dateCreatedStr: 1987-09-30 15:11:25
+      lastDateReadStr: 1990-03-13 11:07:25
+      lastDateWrittenStr: 1987-09-30 15:11:26
+      bpunValid: null
+    - name: FOCUS-DATA-G00:BRF
+      type: BRF
+      pages: 4
+      bytes: 6219
+      userName: SYSTEM
+      dateCreated: 2524771051
+      lastDateRead: 2698686954
+      lastDateWritten: 2524771053
+      dateCreatedStr: 1987-09-30 15:11:43
+      lastDateReadStr: 1990-03-13 11:07:42
+      lastDateWrittenStr: 1987-09-30 15:11:45
+      bpunValid: null
+    - name: FOCUS-ENV-EN-G00:FORM
+      type: FORM
+      pages: 2
+      bytes: 4096
+      userName: SYSTEM
+      dateCreated: 2574568284
+      lastDateRead: 2698686958
+      lastDateWritten: 2574568298
+      dateCreatedStr: 1988-05-26 12:45:28
+      lastDateReadStr: 1990-03-13 11:07:46
+      lastDateWrittenStr: 1988-05-26 12:45:42
+      bpunValid: null
+    - name: FOCUS-DUMMY-G00:BRF
+      type: BRF
+      pages: 1
+      bytes: 1191
+      userName: SYSTEM
+      dateCreated: 2524771058
+      lastDateRead: 2698686968
+      lastDateWritten: 2524771059
+      dateCreatedStr: 1987-09-30 15:11:50
+      lastDateReadStr: 1990-03-13 11:07:56
+      lastDateWrittenStr: 1987-09-30 15:11:51
+      bpunValid: null
+    - name: MON-CALL-1B-A00:BRF
+      type: BRF
+      pages: 3
+      bytes: 6120
+      userName: SYSTEM
+      dateCreated: 2519898024
+      lastDateRead: 2698686976
+      lastDateWritten: 2519898024
+      dateCreatedStr: 1987-08-25 09:30:40
+      lastDateReadStr: 1990-03-13 11:08:00
+      lastDateWrittenStr: 1987-08-25 09:30:40
+      bpunValid: null
+provenance:
+  contributor: Tingo
+  originalPath: tingo/MEDITEBS.img
+  dateImaged: 2016-07-23
+  importedAt: 2026-12-14T00:01:54.292Z
+photos:
+  disk: []
+  set: []
+tags:
+  - reviewed-unassigned
+docs:
+  piDocId: null
+  pdDocId: null
+  relatedDocIds: []
+  externalUrls: []
+storageClass: floppy-in-git
+internetArchive:
+  itemId: norskdata-floppy-img-2a4a2a023798
+  syncStatus: pending

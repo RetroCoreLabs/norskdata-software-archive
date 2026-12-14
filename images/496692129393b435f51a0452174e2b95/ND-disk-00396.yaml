@@ -1,6 +1,9 @@
 id: img-496692129393
 volumeName: PRO-10022E
 md5: 496692129393b435f51a0452174e2b95
+product:
+  id: ND-10022
+  version: E
 image:
   sizeBytes: 319488
   format: raw

@@ -1,6 +1,10 @@
 id: os-n-10-102-i-c3b65117
 volumeName: N-10-102-III
 md5: c3b65117b5aea5bd9aa23f88553755ec
+product:
+  id: ND-10174
+  version: H
+  diskNumber: 3
 image:
   sizeBytes: 315392
   format: raw

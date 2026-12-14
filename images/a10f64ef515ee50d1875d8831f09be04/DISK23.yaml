@@ -1,6 +1,9 @@
 id: img-a10f64ef515e
 volumeName: null
 md5: a10f64ef515ee50d1875d8831f09be04
+product:
+  id: ND-211291
+  version: H
 image:
   sizeBytes: 315392
   format: raw

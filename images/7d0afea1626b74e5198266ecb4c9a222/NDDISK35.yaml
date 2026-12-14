@@ -1,6 +1,10 @@
 id: img-7d0afea1626b
 volumeName: ND-10079K-2
 md5: 7d0afea1626b74e5198266ecb4c9a222
+product:
+  id: ND-10079
+  version: K
+  diskNumber: 2
 image:
   sizeBytes: 315392
   format: raw

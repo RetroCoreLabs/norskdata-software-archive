@@ -1,6 +1,10 @@
 id: os-n-10-102-i-ebe38e11
 volumeName: N-10-102-I
 md5: ebe38e116409a6b1f945b758ab2f0b73
+product:
+  id: ND-10174
+  version: H
+  diskNumber: 1
 image:
   sizeBytes: 315392
   format: raw

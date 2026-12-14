@@ -1,6 +1,9 @@
 id: img-4c41dd5d39ca
 volumeName: ND-10013K-SSR-01
 md5: 4c41dd5d39caf7c8e470e71c6252c672
+product:
+  id: ND-10013
+  version: K
 image:
   sizeBytes: 315392
   format: raw

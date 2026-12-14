@@ -1,6 +1,10 @@
 id: img-566800e8f34f
 volumeName: null
 md5: 566800e8f34f1ef088df949c0d0aa04d
+product:
+  id: ND-211187
+  version: A00
+  diskNumber: 2
 image:
   sizeBytes: 1310720
   format: raw

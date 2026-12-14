@@ -1,6 +1,9 @@
 id: img-78c40a0f40ba
 volumeName: null
 md5: 78c40a0f40ba6671427db6854c5db7e5
+product:
+  id: ND-10400
+  version: A
 image:
   sizeBytes: 315392
   format: raw

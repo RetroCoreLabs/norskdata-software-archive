@@ -37,7 +37,8 @@ provenance:
 imagingLogs:
   - ND-10721A.log
 photos:
-  disk: []
+  disk:
+    - ND-10721A-PHOTO.png
   set: []
 tags: []
 docs:

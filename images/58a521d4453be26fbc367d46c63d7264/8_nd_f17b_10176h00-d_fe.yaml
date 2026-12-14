@@ -2,6 +2,7 @@ id: nd-10176-h00-d1-58a521d4
 volumeName: 10176H00-D
 md5: 58a521d4453be26fbc367d46c63d7264
 product:
+  id: ND-10176
   version: H00
 image:
   sizeBytes: 1261568

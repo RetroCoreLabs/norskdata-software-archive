@@ -1,0 +1,51 @@
+id: nd-210721-c00-d1-eebf901e
+volumeName: 210721C00-XX-01D
+md5: eebf901ee22caf1c40efa82b03e08a3f
+product:
+  id: ND-210721
+  version: C00
+  diskNumber: 1
+  language: XX
+image:
+  sizeBytes: 1261568
+  format: raw
+  controller: floppy
+  totalPages: 616
+  pageSize: 2048
+  bootFormat: none
+filesystem: ndfs
+ndfs:
+  users:
+    - name: FLOPPY-USER
+      pagesUsed: 46
+  files:
+    - name: BRF-LINKER-C00:PROG
+      type: PROG
+      pages: 44
+      bytes: 155648
+      userName: FLOPPY-USER
+      dateCreated: 2517435499
+      lastDateRead: 2517947307
+      lastDateWritten: 2517435503
+      dateCreatedStr: 1987-08-06 16:17:43
+      lastDateReadStr: 1987-08-10 13:14:43
+      lastDateWrittenStr: 1987-08-06 16:17:47
+      bpunValid: null
+provenance:
+  contributor: Tingo
+  originalPath: tingo/210721C00-XX-01D.img
+  dateImaged: 2016-07-24
+  importedAt: 2026-12-14T00:01:54.143Z
+photos:
+  disk: []
+  set: []
+tags: []
+docs:
+  piDocId: null
+  pdDocId: null
+  relatedDocIds: []
+  externalUrls: []
+storageClass: floppy-in-git
+internetArchive:
+  itemId: norskdata-floppy-nd-210721-c00-d1-eebf901e
+  syncStatus: pending

@@ -1,6 +1,10 @@
 id: img-5abb5522f230
 volumeName: N-10-102-I
 md5: 5abb5522f2307a0e61bf5e98d5838ae9
+product:
+  id: ND-10174
+  version: H
+  diskNumber: 1
 image:
   sizeBytes: 315392
   format: raw

@@ -1,6 +1,10 @@
 id: img-6a2ae04158dd
 volumeName: null
 md5: 6a2ae04158dd55e8c2d5560805fbbaf3
+product:
+  id: ND-210523
+  version: G02
+  diskNumber: 1
 image:
   sizeBytes: 315392
   format: raw

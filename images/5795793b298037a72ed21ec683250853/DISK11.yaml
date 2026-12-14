@@ -1,6 +1,10 @@
 id: img-5795793b2980
 volumeName: ND-10079K-1
 md5: 5795793b298037a72ed21ec683250853
+product:
+  id: ND-10079
+  version: K
+  diskNumber: 1
 image:
   sizeBytes: 315392
   format: raw

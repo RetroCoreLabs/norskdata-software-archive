@@ -1,6 +1,9 @@
 id: img-ce51aaadb216
 volumeName: null
 md5: ce51aaadb2160dc6c0f709d5bd54b874
+product:
+  id: ND-10080
+  version: J
 image:
   sizeBytes: 1310720
   format: raw

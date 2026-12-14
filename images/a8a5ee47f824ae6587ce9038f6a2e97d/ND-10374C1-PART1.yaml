@@ -2,7 +2,8 @@ id: nd-10374-c1-d1-a8a5ee47
 volumeName: ND-10374C1-PART1
 md5: a8a5ee47f824ae6587ce9038f6a2e97d
 product:
-  version: C1
+  id: ND-10374
+  version: C01
   diskNumber: 1
 image:
   sizeBytes: 315392
@@ -97,11 +98,9 @@ provenance:
 imagingLogs:
   - ND-10374C1-PART1.log
 photos:
-  disk: []
-  set:
-    - ND-10374C-PART2-PHOTO.png
-    - ND-10374C-PART3-PHOTO.png
+  disk:
     - ND-10374C1-PART1-PHOTO.png
+  set: []
 tags: []
 docs:
   piDocId: null

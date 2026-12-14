@@ -135,7 +135,8 @@ provenance:
 imagingLogs:
   - 210166F02-XX-01D.log
 photos:
-  disk: []
+  disk:
+    - 210166F02-XX-01D-PHOTO.png
   set: []
 tags: []
 docs:

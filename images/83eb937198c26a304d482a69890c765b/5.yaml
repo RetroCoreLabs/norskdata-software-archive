@@ -1,6 +1,10 @@
 id: img-83eb937198c2
 volumeName: null
 md5: 83eb937198c26a304d482a69890c765b
+product:
+  id: ND-211299
+  version: A00
+  diskNumber: 1
 image:
   sizeBytes: 1250304
   format: raw

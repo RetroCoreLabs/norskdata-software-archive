@@ -1,6 +1,9 @@
 id: patch-nd-patch-sin-k-e882d3a5
 volumeName: ND-PATCH-SIN-K
 md5: e882d3a5f64aac8e3d5d500477e0f925
+product:
+  id: ND-211291
+  version: K
 image:
   sizeBytes: 1310720
   format: raw

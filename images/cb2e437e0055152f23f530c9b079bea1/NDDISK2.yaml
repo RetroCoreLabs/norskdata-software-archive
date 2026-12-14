@@ -1,6 +1,9 @@
 id: patch-patch-sintran-cb2e437e
 volumeName: PATCH-SINTRAN
 md5: cb2e437e0055152f23f530c9b079bea1
+product:
+  id: ND-211291
+  version: H
 image:
   sizeBytes: 315392
   format: raw
