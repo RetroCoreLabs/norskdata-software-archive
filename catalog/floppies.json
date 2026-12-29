@@ -52465,32 +52465,16 @@
     "controller": "floppy",
     "totalPages": null,
     "pageSize": null,
-    "bootFormat": "binary",
+    "bootFormat": null,
     "bootProgram": null,
     "cpuTarget": null,
     "osRequirement": null,
     "ndfs": null,
-    "filesystem": "ndfs",
+    "filesystem": "memory",
     "volumeLabel": null,
     "backupSet": null,
     "backupFiles": null,
-    "condition": {
-      "status": "damaged",
-      "parser": "ndfs",
-      "parserError": "Invalid NDFS master block",
-      "ndNamesFound": 35,
-      "ndNameSamples": [
-        "YPCLE:CX",
-        "UPU:RLA",
-        "KPY:SD",
-        "PROJNAM:DATA",
-        "RTPROJ:DATA",
-        "ACCOUNTS:DATA",
-        "MAILBOX:DATA",
-        "PNLE:MQ"
-      ],
-      "recovery": null
-    },
+    "condition": null,
     "dosFiles": null,
     "docs": {
       "piDocId": null,
@@ -55953,32 +55937,16 @@
     "controller": "floppy",
     "totalPages": null,
     "pageSize": null,
-    "bootFormat": "binary",
+    "bootFormat": null,
     "bootProgram": null,
     "cpuTarget": null,
     "osRequirement": null,
     "ndfs": null,
-    "filesystem": "ndfs",
+    "filesystem": "memory",
     "volumeLabel": null,
     "backupSet": null,
     "backupFiles": null,
-    "condition": {
-      "status": "damaged",
-      "parser": "ndfs",
-      "parserError": "Block 33204906 out of range",
-      "ndNamesFound": 71,
-      "ndNameSamples": [
-        "LOAD-MODE:MODE",
-        "XMSG-START:MODE",
-        "CP-DISC-NEW:PRO",
-        "HTVDHSVD:RL",
-        "XQ9:WJWB",
-        "HENT-MODE:MODE",
-        "ND500-HENT:MODE",
-        "AD-MODE:MODE"
-      ],
-      "recovery": null
-    },
+    "condition": null,
     "dosFiles": null,
     "docs": {
       "piDocId": null,
@@ -55989,7 +55957,8 @@
     "provenance": {
       "contributor": "gandalf",
       "originalPath": "000/ND-disk-00070.img",
-      "dateImaged": "2020-02-29"
+      "dateImaged": "2020-02-29",
+      "notes": "One bad sector in the read log: track 46 side 0 sector 2, page 369. ND-disk-00221 is a clean read of the same disk contents."
     },
     "storage": {
       "git": {
@@ -67446,32 +67415,16 @@
     "controller": "floppy",
     "totalPages": null,
     "pageSize": null,
-    "bootFormat": "binary",
+    "bootFormat": null,
     "bootProgram": null,
     "cpuTarget": null,
     "osRequirement": null,
     "ndfs": null,
-    "filesystem": "ndfs",
+    "filesystem": "memory",
     "volumeLabel": null,
     "backupSet": null,
     "backupFiles": null,
-    "condition": {
-      "status": "damaged",
-      "parser": "ndfs",
-      "parserError": "Block 33204906 out of range",
-      "ndNamesFound": 71,
-      "ndNameSamples": [
-        "LOAD-MODE:MODE",
-        "XMSG-START:MODE",
-        "CP-DISC-NEW:PRO",
-        "HTVDHSVD:RL",
-        "XQ9:WJWB",
-        "HENT-MODE:MODE",
-        "ND500-HENT:MODE",
-        "AD-MODE:MODE"
-      ],
-      "recovery": null
-    },
+    "condition": null,
     "dosFiles": null,
     "docs": {
       "piDocId": null,
@@ -101102,32 +101055,16 @@
     "controller": "floppy",
     "totalPages": null,
     "pageSize": null,
-    "bootFormat": "binary",
+    "bootFormat": null,
     "bootProgram": null,
     "cpuTarget": null,
     "osRequirement": null,
     "ndfs": null,
-    "filesystem": "ndfs",
+    "filesystem": "memory",
     "volumeLabel": null,
     "backupSet": null,
     "backupFiles": null,
-    "condition": {
-      "status": "damaged",
-      "parser": "ndfs",
-      "parserError": "Block 33204906 out of range",
-      "ndNamesFound": 71,
-      "ndNameSamples": [
-        "LOAD-MODE:MODE",
-        "XMSG-START:MODE",
-        "CP-DISC-NEW:PRO",
-        "HTVDHSVD:RL",
-        "XQ9:WJWB",
-        "HENT-MODE:MODE",
-        "ND500-HENT:MODE",
-        "AD-MODE:MODE"
-      ],
-      "recovery": null
-    },
+    "condition": null,
     "dosFiles": null,
     "docs": {
       "piDocId": null,
@@ -101138,7 +101075,8 @@
     "provenance": {
       "contributor": "gandalf",
       "originalPath": "000/ND-disk-00070b.img",
-      "dateImaged": "2020-02-29"
+      "dateImaged": "2020-02-29",
+      "notes": "One bad sector in the read log: track 44 side 0 sector 7, page 355. ND-disk-00221 is a clean read of the same disk contents."
     },
     "storage": {
       "git": {

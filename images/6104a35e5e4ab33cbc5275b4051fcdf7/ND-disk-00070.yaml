@@ -9,27 +9,12 @@ image:
   sizeBytes: 1310720
   format: raw
   controller: floppy
-  bootFormat: binary
-filesystem: ndfs
-condition:
-  status: damaged
-  parser: ndfs
-  parserError: Block 33204906 out of range
-  ndNamesFound: 71
-  ndNameSamples:
-    - LOAD-MODE:MODE
-    - XMSG-START:MODE
-    - CP-DISC-NEW:PRO
-    - HTVDHSVD:RL
-    - XQ9:WJWB
-    - HENT-MODE:MODE
-    - ND500-HENT:MODE
-    - AD-MODE:MODE
-  recovery: null
+filesystem: memory
 provenance:
   contributor: gandalf
   originalPath: 000/ND-disk-00070.img
   dateImaged: 2020-02-29
+  notes: "One bad sector in the read log: track 46 side 0 sector 2, page 369. ND-disk-00221 is a clean read of the same disk contents."
   importedAt: 2026-08-11T16:47:33.922Z
 imagingLogs:
   - ND-disk-00070.txt
