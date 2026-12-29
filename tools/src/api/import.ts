@@ -502,7 +502,9 @@ export async function importImage(
 
   const ndfsResult = await tryParseNdfs(buffer);
 
-  const bootArea = readBootArea(buffer);
+  const filesystem = detectFilesystem(buffer, !!ndfsResult);
+  // Page 0 of a memory image is memory contents, not a boot area.
+  const bootArea = filesystem === 'memory' ? { format: null, program: null } : readBootArea(buffer);
   const volumeName = ndfsResult?.volumeName ?? null;
   const productMatch = matchProduct(volumeName);
   const id = generateId(md5, volumeName);
@@ -653,7 +655,7 @@ export async function importImage(
     // Record what the image actually holds. An image the NDFS parser rejects is
     // not necessarily broken - it may be an MS-DOS floppy or a tar written
     // straight to the media.
-    filesystem: detectFilesystem(buffer, !!ndfsResult),
+    filesystem,
     volumeLabel: readDosLabel(buffer),
     backupSet: readBackupSet(buffer),
     backupFiles: readBackupFiles(buffer),

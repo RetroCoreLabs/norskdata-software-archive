@@ -198,7 +198,7 @@ the first `0x21` **packed**, so it validates nothing:
   volume (`VOL1`, owner `AGNETA`, set `INVENT`) came back as a boot format
   because a `0x21` at offset 283 was followed by four zero bytes. `bootFormat`
   is now written only for `filesystem: ndfs` and for images with no readable
-  filesystem, never for DOS, tar, BACKUP-SYSTEM or WINCH-TO-FLOPP volumes.
+  filesystem, never for DOS, tar, BACKUP-SYSTEM or WINCH-TO-FLOPP volumes, or memory images.
 
 `MasterBlock.fromBytes()` carries a second copy of the old FLOMON test
 (`master-block.ts`, `detectFlomon`, lines 120-140) which scans only the first

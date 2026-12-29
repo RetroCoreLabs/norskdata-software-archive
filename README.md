@@ -214,6 +214,7 @@ A real collection contains more than ND floppies. Every image records a `filesys
 | `backup` | SINTRAN III BACKUP-SYSTEM, an ANSI-labelled volume (`VOL1`) | file names, types, dates, sizes per volume |
 | `winch` | WINCH-TO-FLOPP, a page dump of a whole directory | directory name, "volume N of M", page map — **no file names exist on the media** |
 | `tar` | a tar archive written straight to the media | `tar -tf` lists it directly |
+| `memory` | raw memory contents that a program on another disk of the set loads (Disk Restore, ND-211187) | raw bytes via the hex viewer — **there never was a filesystem on the media** |
 | `none` | blank disk, failed read, or a format not recognised | raw bytes via the hex viewer |
 
 An image can also be recorded as `ndfs` and carry a `condition: damaged` block: ND material is plainly in the bytes (SINTRAN `NAME:TYPE` file names survive the parity bit) but the filesystem structures cannot be read, so no file list can be produced. It is still an ND floppy and is filed as one, marked in the catalog listing and filterable there (**Condition — Any / Readable / Damaged only**). See [docs/media-condition.md](docs/media-condition.md) for how that is decided and what to expect from such a disk.
@@ -239,7 +240,7 @@ ND-disk-00131.img  backup  1232 KB  BACK  owner AGNETA, 52 file(s), 8 stale labe
 
 Note on BACKUP-SYSTEM volumes: the media is not erased before use, so labels from an **older** backup survive in areas the new run did not overwrite. Those are flagged as stale rather than mixed in with the current run.
 
-The catalog lists ND floppies by default; the other kinds are one click away (`#/catalog?filesystem=dos`, `backup`, `winch`, `none`, `all`). The public site filters the same material with a **Media** and a **Condition** dropdown, and its dashboard links straight into them — a contributor row opens that contributor's floppies, the Unmatched count opens the floppies with no product assigned.
+The catalog lists ND floppies by default; the other kinds are one click away (`#/catalog?filesystem=dos`, `backup`, `winch`, `memory`, `none`, `all`). The public site filters the same material with a **Media** and a **Condition** dropdown, and its dashboard links straight into them — a contributor row opens that contributor's floppies, the Unmatched count opens the floppies with no product assigned.
 
 ### The file list is recorded, whatever the filesystem
 
@@ -251,6 +252,7 @@ Every floppy carries its contents in its YAML, so the catalog can list and searc
 | `dos` | `dosFiles` | the whole FAT tree — path (subdirectories included), size, timestamp |
 | `backup` | `backupFiles` | every file the ANSI labels name, with the stale ones flagged |
 | `winch` | *(none possible)* | WINCH-TO-FLOPP stores no file names on the media |
+| `memory` | *(none possible)* | raw memory contents, no files |
 
 Searching a file name therefore finds the floppy in either front-end: `COMMAND.COM` finds MS-DOS disks, `TIDPLAN-INV` finds the BACKUP-SYSTEM volumes holding it, `DMAC` finds ND floppies. Search also matches the name the imaging gave a disk (`ND-disk-00283`), which for a floppy with no readable volume name is the only name it has.
 

@@ -2,7 +2,8 @@
 
 Most images in this archive can be read: a floppy holds an ND filesystem, an
 MS-DOS filesystem, a SINTRAN III BACKUP-SYSTEM volume, a WINCH-TO-FLOPP volume
-or a tar archive, and the catalog can list what is on it.
+or a tar archive, and the catalog can list what is on it. A few hold raw memory
+contents, which have no files to list.
 
 Some cannot, and they are not all the same kind of "cannot". The `condition`
 block in a floppy's YAML records the difference.
@@ -90,6 +91,33 @@ off the physical floppy.
 these are one of a set of repeat reads where every attempt failed differently,
 so a fresh read - or reading the other side, for the 8 inch double-sided disks -
 may well produce a floppy that parses.
+
+## memory image
+
+`filesystem: memory` with no `condition` block: the floppy holds raw memory
+contents and never had a filesystem. It is not damaged.
+
+The known ones are disks 2 and 3 of ND-211187 Disk Restore, version A00. Disk 1
+is an ordinary ND floppy with one file, `FLOMEM:BPUN`, whose messages include
+`FLOppy to MEMory copying A01` and `Insert next floppy`. ND-895560-2-EN says, for
+version B, to start from disk 1 and follow the instructions to read disks 2
+and 3.
+
+**How it is decided.** There is no header to test. Parts of the memory hold a
+counting pattern of four words, `0001 high low AAAA`, with `low` going up by 4
+each time. An image that no other test recognises, and that holds at least one
+whole 2048-byte page of this pattern, is a memory image. In December 2026 four of
+the 1145 images did. Two unrelated damaged ND floppies hold 90 records of the
+pattern, less than the 256 that fill a page, and stay damaged.
+
+The pattern also shows that the two disks belong together: it fills the last 34
+pages of disk 2 and goes on with the next number on the first page of disk 3.
+
+**Why this test comes before "damaged".** Text that looks like `NAME:TYPE` is
+present in the memory contents, so these floppies used to be recorded as damaged
+ND floppies.
+
+A memory image with no such page in it would not be recognised.
 
 ## no filesystem
 

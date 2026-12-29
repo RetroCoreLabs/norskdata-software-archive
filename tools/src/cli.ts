@@ -386,10 +386,10 @@ program
 program
   .command('identify <path>')
   .alias('detect')
-  .description('Identify what a disk image holds (NDFS, MS-DOS, BACKUP-SYSTEM, WINCH-TO-FLOPP, tar) - a file or a folder of images')
+  .description('Identify what a disk image holds (NDFS, MS-DOS, BACKUP-SYSTEM, WINCH-TO-FLOPP, tar, memory image) - a file or a folder of images')
   .option('-r, --recursive', 'descend into sub-folders')
   .option('--json', 'machine-readable output')
-  .option('--only <kind>', 'list only images of this kind (ndfs, dos, backup, winch, tar, none)')
+  .option('--only <kind>', 'list only images of this kind (ndfs, dos, backup, winch, tar, memory, none)')
   .action(async (target: string, opts: { recursive?: boolean; json?: boolean; only?: string }) => {
     const { stat, readdir } = await import('fs/promises');
     const { join } = await import('path');

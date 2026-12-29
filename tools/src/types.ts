@@ -158,7 +158,7 @@ export interface CatalogEntry {
    * empty disk or a failed read. Detected from the bytes at import and
    * re-runnable afterwards; null means it has never been looked at.
    */
-  filesystem?: 'ndfs' | 'dos' | 'tar' | 'backup' | 'winch' | 'none' | null;
+  filesystem?: 'ndfs' | 'dos' | 'tar' | 'backup' | 'winch' | 'memory' | 'none' | null;
   /**
    * Volume label of a non-NDFS filesystem - the FAT label on an MS-DOS disk.
    * These carry ND part numbers (30002EN1A00, 30022XX2N06), so the Matcher can

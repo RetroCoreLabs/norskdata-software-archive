@@ -681,7 +681,7 @@ app.get('/api/floppies', async (req, res) => {
     // Images with no ND filesystem - empty disks, failed reads, MS-DOS floppies,
     // tar archives - are hidden from the catalog by default. They have no volume
     // name and no file list, so they only pad the listing; ?filesystem=all shows
-    // them, ?filesystem=dos|tar|none shows one kind.
+    // them, ?filesystem=dos|tar|memory|none shows one kind.
     const filterFs = req.query.filesystem ? String(req.query.filesystem) : 'ndfs';
 
     let results = cat.entries;
@@ -2689,6 +2689,8 @@ app.post('/api/detect-filesystem', async (req, res) => {
           if (recovered.ndfs) e.ndfs = recovered.ndfs;
         } else if (kind !== 'none') {
           e.condition = null;
+          // Page 0 of a memory image is memory contents, not a boot area.
+          if (kind === 'memory') { e.bootFormat = null; e.bootProgram = null; }
         }
         if (e.storage?.git?.yamlPath) await saveFloppyYaml(ROOT_DIR, e);
         changed++;

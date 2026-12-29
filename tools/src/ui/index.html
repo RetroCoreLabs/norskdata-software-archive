@@ -3784,12 +3784,12 @@ tr.ndfs-file-selected,
       // only, and the disks with no ND filesystem are reachable from here.
       var fs = catalogState.filesystem || 'ndfs';
       var fsLabel = { ndfs: 'ND floppies', dos: 'MS-DOS disks', tar: 'tar archives',
-                      backup: 'BACKUP-SYSTEM volumes', winch: 'WINCH-TO-FLOPP volumes',
+                      backup: 'BACKUP-SYSTEM volumes', winch: 'WINCH-TO-FLOPP volumes', memory: 'memory images',
                       none: 'no filesystem', all: 'all media' }[fs] || fs;
-      var links = ['ndfs', 'dos', 'backup', 'winch', 'tar', 'none', 'all'].filter(function(k) { return k !== fs; })
+      var links = ['ndfs', 'dos', 'backup', 'winch', 'tar', 'memory', 'none', 'all'].filter(function(k) { return k !== fs; })
         .map(function(k) {
           var lbl = { ndfs: 'ND floppies', dos: 'MS-DOS', backup: 'BACKUP-SYSTEM', winch: 'WINCH-TO-FLOPP',
-                      tar: 'tar', none: 'no filesystem', all: 'all' }[k];
+                      tar: 'tar', memory: 'memory image', none: 'no filesystem', all: 'all' }[k];
           return '<a href="#/catalog?filesystem=' + k + '">' + lbl + '</a>';
         }).join(' · ');
       document.getElementById('cat-total').innerHTML = data.total + ' ' + fsLabel +
@@ -5269,6 +5269,9 @@ tr.ndfs-file-selected,
       } else if (e.filesystem === 'tar') {
         html += '<div class="nd-card"><p class="nd-text-muted">This image is a tar archive written straight to the media, not a filesystem. ' +
           'Use the HEX viewer, or extract it with <code>tar -xf</code>.</p></div>';
+      } else if (e.filesystem === 'memory') {
+        html += '<div class="nd-card"><p class="nd-text-muted">This floppy holds raw memory contents that a program on another disk of the set loads. ' +
+          'It has no filesystem, so there is no file list. Use the HEX viewer to look at the bytes.</p></div>';
       } else {
         html += '<div class="nd-card"><p class="nd-text-muted">' +
           (e.filesystem === 'none'

@@ -1850,13 +1850,13 @@ function getAppJS(): string {
   /**
    * What an image holds. Most are NDFS, but the archive also has MS-DOS
    * floppies, SINTRAN BACKUP-SYSTEM volumes, WINCH-TO-FLOPP directory backups,
-   * tar archives and blank or unreadable disks. Without this the whole lot just
+   * tar archives, raw memory contents and blank or unreadable disks. Without this the whole lot just
    * reads "unmatched" with nothing saying why.
    */
-  var MEDIA_LABEL = { ndfs: 'NDFS', dos: 'DOS', backup: 'BACKUP', winch: 'WINCH', tar: 'TAR', none: 'none' };
+  var MEDIA_LABEL = { ndfs: 'NDFS', dos: 'DOS', backup: 'BACKUP', winch: 'WINCH', tar: 'TAR', memory: 'MEMORY', none: 'none' };
   var MEDIA_FILTERS = [
     ['all', 'All media'], ['ndfs', 'ND filesystem'], ['dos', 'MS-DOS'],
-    ['backup', 'BACKUP-SYSTEM'], ['winch', 'WINCH-TO-FLOPP'], ['tar', 'tar archive'], ['none', 'no filesystem'],
+    ['backup', 'BACKUP-SYSTEM'], ['winch', 'WINCH-TO-FLOPP'], ['tar', 'tar archive'], ['memory', 'memory image'], ['none', 'no filesystem'],
   ];
   /** What an image counts as when the filter runs: undetected images count as ND. */
   function mediaOf(e) {
@@ -2730,6 +2730,14 @@ function getAppJS(): string {
           ? ' (original pages ' + e.backupSet.pageFirst + ' to ' + e.backupSet.pageLast + ')' : '') +
         '. This format stores no file names on the media: they appear only when every volume of the set is ' +
         'reassembled. The backup viewer shows the page map and the state of the whole set.</p>';
+    }
+
+    // ── Memory image: no filesystem was ever on the media ──
+    if (full && e.filesystem === 'memory') {
+      html += '<h3 style="margin:1rem 0 0.35rem">What is on this floppy</h3>';
+      html += '<p class="nd-text-muted" style="margin:0 0 0.5rem;font-size:0.85rem">' +
+        'Raw memory contents that a program on another disk of the set loads. It has no filesystem, so there is ' +
+        'no file list. The HEX viewer shows the bytes.</p>';
     }
 
     // ── Other reads of the same physical floppy ──

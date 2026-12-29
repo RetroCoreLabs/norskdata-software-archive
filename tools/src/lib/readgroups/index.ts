@@ -21,7 +21,7 @@ export type ReadGrade =
   | 'clean'         // the filesystem was read as it stands
   | 'recovered'     // readable only after rebuilding the master block pointers
   | 'damaged'       // ND material, nothing readable
-  | 'other'         // a filesystem that is not NDFS: DOS, tar, a backup volume
+  | 'other'         // not NDFS, but recognised: DOS, tar, a backup volume, a memory image
   | 'empty';        // no filesystem and no ND material: blank, erased or a failed read
 
 export interface ReadInput {

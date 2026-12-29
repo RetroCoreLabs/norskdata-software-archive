@@ -14,7 +14,7 @@
 import { DosVolume } from '../lib/dosfs/index.js';
 import { isWinchVolume, readWinchVolume, isBackupVolume, readBackupVolume } from '../lib/ndbackup/index.js';
 
-export type FilesystemKind = 'ndfs' | 'dos' | 'tar' | 'backup' | 'winch' | 'none';
+export type FilesystemKind = 'ndfs' | 'dos' | 'tar' | 'backup' | 'winch' | 'memory' | 'none';
 
 /**
  * A v7 (pre-POSIX) tar has no "ustar" magic - `file` identifies it by the
@@ -144,6 +144,49 @@ export function looksLikeWinchBackup(buf: Buffer | Uint8Array): boolean {
   return true;
 }
 
+/** Page size of the media, and of the memory pages stored on a memory image. */
+const MEMORY_PAGE = 2048;
+
+/**
+ * How many whole pages of a memory image hold the unused-memory pattern.
+ *
+ * Disk Restore (ND-211187) disks 2 and 3 are raw memory contents that the
+ * program on disk 1, FLOMEM:BPUN, copies back into memory. They have no header
+ * and no filesystem, so there is nothing to recognise them by except one thing:
+ * parts of the memory hold a counting pattern. Each record is four big-endian
+ * words - 0001, high, low, AAAA - where low steps by 4 from 0002 up to 01FE and
+ * high goes up by one when low starts again. A page is exactly 256 records.
+ *
+ * Measured over the 1145 images in the archive in December 2026: the three
+ * reads of disk 3 and the one of disk 2 hold runs of 2816 records and more. Two
+ * unrelated damaged ND floppies (ND-disk-00026, ND-disk-00099) hold a run of 90
+ * records, which is why a whole page is required. No other image has a run of
+ * eight or more.
+ */
+export function memoryPatternPages(buf: Buffer | Uint8Array): number {
+  const word = (o: number) => (buf[o] << 8) | buf[o + 1];
+  let pages = 0;
+  for (let start = 0; start + MEMORY_PAGE <= buf.length; start += MEMORY_PAGE) {
+    let previous = -1;
+    let matches = true;
+    for (let o = start; o < start + MEMORY_PAGE; o += 8) {
+      const value = word(o + 2) * 0x200 + word(o + 4);
+      if (word(o) !== 1 || word(o + 6) !== 0xaaaa || (previous !== -1 && value !== previous + 4)) {
+        matches = false;
+        break;
+      }
+      previous = value;
+    }
+    if (matches) pages++;
+  }
+  return pages;
+}
+
+/** True when the image is raw memory contents, see memoryPatternPages(). */
+export function looksLikeMemoryImage(buf: Buffer | Uint8Array): boolean {
+  return memoryPatternPages(buf) > 0;
+}
+
 /**
  * Classify an image. `ndfsParsed` is whether the NDFS parser found a
  * filesystem - that is the authority for ND media, and only images it rejects
@@ -155,6 +198,8 @@ export function detectFilesystem(buf: Buffer, ndfsParsed: boolean): FilesystemKi
   if (looksLikeWinchBackup(buf)) return 'winch';
   if (looksLikeTar(buf)) return 'tar';
   if (looksLikeDos(buf)) return 'dos';
+  // Last, because it is the only test that rests on contents and not on a header.
+  if (looksLikeMemoryImage(buf)) return 'memory';
   return 'none';
 }
 

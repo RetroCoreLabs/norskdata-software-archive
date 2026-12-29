@@ -9,7 +9,7 @@
 import { readFile } from 'fs/promises';
 import { gunzipSync } from 'zlib';
 import { extname } from 'path';
-import { detectFilesystem, type FilesystemKind } from './filesystem-detect.js';
+import { detectFilesystem, memoryPatternPages, type FilesystemKind } from './filesystem-detect.js';
 import { detectBootFormat as detectBootFormatBytes, detectBootProgram } from './boot-format.js';
 import { pageAlign } from '../lib/ndfsalign/index.js';
 import { DosVolume } from '../lib/dosfs/index.js';
@@ -133,6 +133,11 @@ export async function identifyImage(path: string): Promise<Identification> {
       }
       case 'tar':
         return { ...base, detail: 'tar archive written to the media' };
+      case 'memory':
+        return {
+          ...base,
+          detail: `raw memory contents, no filesystem, ${memoryPatternPages(buf)} page(s) of unused-memory pattern`,
+        };
       default: {
         // Say something useful about an image with no filesystem: mostly-fill
         // images are blank disks, the rest are probably bad reads.
