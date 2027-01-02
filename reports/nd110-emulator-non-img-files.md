@@ -158,8 +158,7 @@ they are 44 KB and 34 KB on disk while decoding to the same 315,392 bytes.
 decoder produced exactly that for all four.
 
 This is the archive's stated single-density ND 8-inch raw size. It is also
-315,392 ÷ 2048 = **exactly 154 NDFS pages** — the 154-page geometry named in
-`CLAUDE.md`. `tools/src/lib/ndfsalign/index.ts` defines
+315,392 ÷ 2048 = **exactly 154 NDFS pages**, a known geometry of ND floppies. `tools/src/lib/ndfsalign/index.ts` defines
 `NDFS_PAGE_SIZE = 2048` and `isPageAligned()` returns true when the length is a
 whole multiple of it, so 315,392 needs **no padding at all** and
 `pageAlign()` returns the buffer untouched.
